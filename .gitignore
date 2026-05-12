@@ -1,0 +1,50 @@
+# Moodle config
+config.php
+
+# Environment files
+.env
+.env.*
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Moodle temp/cache
+moodledata/
+cache/
+localcache/
+temp/
+trashdir/
+sessions/
+
+# IDE
+.vscode/
+.idea/
+
+# Composer
+vendor/
+
+# npm
+dist/
+build/
+
+# AI backend temp
+uploads/
+chromadb/
+faiss_index/
+
+# SQLite
+*.sqlite3
+
+# Gunicorn
+gunicorn.pid
