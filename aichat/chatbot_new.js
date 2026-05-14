@@ -94,50 +94,50 @@
     const base = {
 
       course_home: [
-        'Summarize this course',
-        'What should I study first?',
-        'Show learning path',
-        'Explain course structure'
+        'What railway safety topics are covered?',
+        'Explain railway signaling systems',
+        'How do I prepare for safety assessments?',
+        'Show me operational procedures'
       ],
 
       quiz: [
-        'How do I attempt this quiz?',
-        'What topics does this quiz cover?',
-        'Quiz tips & strategy',
-        'Explain quiz concepts'
+        'What safety regulations are covered in this quiz?',
+        'Key railway operation concepts for assessment',
+        'Safety protocol quiz strategies',
+        'Explain railway terminology in this quiz'
       ],
 
       assignment: [
-        'Help me understand this assignment',
-        'What are the submission requirements?',
-        'How will this be graded?',
-        'Give me a study plan'
+        'Help me understand railway safety requirements',
+        'What are the operational procedure guidelines?',
+        'How will safety compliance be graded?',
+        'Professional study plan for railway operations'
       ],
 
       forum: [
-        'How do discussions work?',
-        'Help me write a forum reply',
-        'Explain this discussion topic'
+        'How to discuss railway safety protocols?',
+        'Professional forum responses for operations',
+        'Explain railway discussion topics professionally'
       ],
 
       grades: [
-        'How are grades calculated?',
-        'What should I improve?',
-        'Explain grading system'
+        'How are safety assessments graded?',
+        'What railway skills need improvement?',
+        'Professional grading criteria overview'
       ],
 
       resource: [
-        'Summarize this resource',
-        'Key takeaways',
-        'Quiz me on this topic',
-        'Related concepts'
+        'Summarize railway safety resource',
+        'Key operational takeaways',
+        'Test my railway safety knowledge',
+        'Related railway regulations and standards'
       ],
 
       generic: [
-        'How do I navigate Moodle?',
-        'Find my courses',
-        'What is due soon?',
-        'Help me study'
+        'How to navigate ZRTI-LMS professionally?',
+        'Find my railway transportation courses',
+        'What safety assessments are due soon?',
+        'Professional study assistance for railway operations'
       ]
     };
 
@@ -430,7 +430,7 @@
       <textarea
         id="ai-input"
         class="ai-text"
-        placeholder="Ask anything about this course..."
+        placeholder="Ask about railway transportation, safety operations, or coursework..."
         rows="1"
       ></textarea>
 
@@ -511,15 +511,17 @@
     renderBotMsg({
 
       message:
-      `Hi! 👋 I'm your AI assistant for ZRTI-LMS.<br><br>
-      I can:
+      `Welcome! I'm your professional AI assistant for ZRTI-LMS, specializing in Railway Transportation & Safety Operations.<br><br>
+      I can assist you with:
       <ul>
-        <li>Explain concepts</li>
-        <li>Summarize lessons</li>
-        <li>Create quizzes</li>
-        <li>Help with assignments</li>
-        <li>Guide you through Moodle</li>
-      </ul>`
+        <li>Railway safety protocols and regulations</li>
+        <li>Operational procedures and standards</li>
+        <li>Technical concepts and terminology</li>
+        <li>Assignment guidance and assessment preparation</li>
+        <li>Professional development in railway operations</li>
+      </ul>
+      <br>
+      How may I assist you with your railway transportation and safety coursework today?`
 
     });
   }

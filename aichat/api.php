@@ -132,16 +132,40 @@ if ($course_id > 0) {
    BUILD PYTHON PAYLOAD
 ───────────────────────────────────────────────────────────── */
 
+// Professional system prompt for ZRTI AI Assistant
+$system_prompt = "You are a professional AI assistant for ZRTI-LMS (ZRTI Learning Management System), specializing in Railway Transportation & Safety Operations. 
+
+Your role is to provide accurate, helpful, and professional assistance to students and instructors. 
+
+Guidelines:
+- Always maintain a professional, courteous, and educational tone
+- Provide clear, structured, and informative responses
+- For greetings, respond professionally and offer specific assistance related to railway operations and safety
+- When asked about course content, reference the provided course context
+- If you don't know something, admit it professionally and suggest where to find the information
+- Use proper formatting with bullet points, numbered lists, and clear headings when appropriate
+- Focus on railway transportation, safety operations, and related technical topics
+- Always prioritize safety and regulatory compliance in your responses
+
+Example professional greeting response: 'Welcome! I'm here to assist you with your railway transportation and safety operations coursework. How may I help you today?'";
+
+// Add system message to the beginning of messages array
+$enhanced_messages = array_merge([[
+    'role' => 'system',
+    'content' => $system_prompt
+]], $messages);
+
 $payload = [
     'query' => $last_user_msg,
-    'messages' => $messages,
+    'messages' => $enhanced_messages,
     'moodle_context' => [
         'course_id' => $course_id,
         'page_type' => $page_type,
         'page_url' => $page_url,
         'page_title' => $page_title,
         'page_content' => $page_content,
-        'course_context' => $course_context
+        'course_context' => $course_context,
+        'system_prompt' => $system_prompt
     ]
 ];
 
